@@ -1,6 +1,7 @@
 # PostgreSQL Booking System
 
-A relational database backend for managing sports facility reservations, built in **PostgreSQL** and **PL/pgSQL**.
+This is a project done by me in order to challeange myself and to learn how to use SQL for bigger and serious projects.
+This is a database for managing sports facility reservations, build using **PostgreSQL** and **PL/pgSQL**
 
 ## Features
 * **Schema & Integrity:** Normalized tables (`users`, `resources`, `bookings`, `booking_audit_log`) with `NUMERIC(10,2)` pricing and `TIMESTAMPTZ` scheduling.
